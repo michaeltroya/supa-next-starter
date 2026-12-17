@@ -166,6 +166,15 @@ import { Button } from '@/components/ui/button'
 const avatarUrl = '/avatar.png'
 ```
 
+### Pre-launch checklist
+
+Before opening your deployed app to real users:
+
+- **Supabase Row Level Security (RLS):** Confirm RLS is enabled on every table in the `public` schema with explicit policies tested against an anonymous key.
+- **Client vs. server secrets:** Double-check that only public values use the `NEXT_PUBLIC_` prefix and no Supabase service-role or secret key is bundled into the browser.
+- **Production Auth URLs:** Update Supabase Auth Site URL and Allowed Redirect URLs from `http://localhost:3000` to your production HTTPS domain.
+- **Response headers & social previews:** Confirm baseline HTTP security headers (configured in `next.config.ts`) and Open Graph metadata (`og:title`, `og:description`, `og:image`) return `200 OK` on your live URL.
+
 ### Switch to Yarn/npm
 
 This starter uses pnpm by default, but this choice is yours. If you'd like to switch to Yarn/npm, delete the `pnpm-lock.yaml` file, install the dependencies with Yarn/npm, change the CI workflow, and Husky Git hooks to use Yarn/npm commands.

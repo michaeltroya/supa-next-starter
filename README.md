@@ -45,7 +45,7 @@
 - 💖 Prettier — Code Formatter for consistent style
 - 🐶 Husky — For running scripts before committing
 - 🚫 lint-staged — Run ESLint and Prettier against staged Git files
-- 👷 GitHub Actions — Run type checks, tests, linting, production builds, and dependency audits on pull requests
+- 👷 GitHub Actions — Run type checks, tests, linting, and production builds on pull requests
 - 🗂 Path Mapping — Import components or images using the `@` prefix
 - ⚪⚫ Dark mode - Toggle theme modes with [next-themes](https://github.com/pacocoursey/next-themes)
 - ✨ Next Top Loader - Render a pleasent top loader on navigation with [nextjs-toploader](https://github.com/TheSGJ/nextjs-toploader)

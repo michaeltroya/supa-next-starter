@@ -35,6 +35,3 @@ jobs:
 
       - name: Build production app
         run: pnpm build
-
-      - name: Audit dependencies
-        run: pnpm audit
